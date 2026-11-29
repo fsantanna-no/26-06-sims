@@ -142,6 +142,13 @@
     - log `p2p/logs/chat-full-r4.log`; ETA ~06/12
     - first 20 posts: pulls, forks = r3
     - per 5k: disk, time vs r3 (r3 superlinear disk)
+    - disk r4 vs r3: 5k +9%, 25k -1%, 40k -9%
+        - r4 ~12 MB per 5k since 10k (linear)
+    - time at 43,320: -4.5% vs r3; forks = r3
+    - reboot 29/11 11:35 (kernel 6.8.0-151) at ~47,018
+    - resumed RESUME=1 from 45k ckpt (11:38, PID 3301),
+      log `chat-full-r4-resume.log` (posts match)
+    - END: join r4.log up to 45k + resume log
 - [ ] explain replay > real disk (old chat 1,304 vs 830)
 
 - storage: replay each END chain on one peer
