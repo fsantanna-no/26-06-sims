@@ -149,6 +149,14 @@
     - resumed RESUME=1 from 45k ckpt (11:38, PID 3301),
       log `chat-full-r4-resume.log` (posts match)
     - END: join r4.log up to 45k + resume log
+    - disk r4 vs r3: 60k -21%, 85k -33%, 100k -40%
+        - r4 ~13 MB per 5k (linear); r3 up to 36 MB
+    - time at 100,490: -7.5% vs r3; forks = r3
+    - OOM kill 02/12 01:15 at 100,500 (driver 5.1 GB RSS,
+      firefox ~6 GB); user closed firefox
+    - resumed RESUME=1 from 100k ckpt (05:39), log
+      `chat-full-r4-resume2.log` (posts match)
+    - END: join r4.log to 45k, resume to 100k, resume2
 - [ ] explain replay > real disk (old chat 1,304 vs 830)
 
 - storage: replay each END chain on one peer
